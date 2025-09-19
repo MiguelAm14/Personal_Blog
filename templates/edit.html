@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Article</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <style>
+        .edit-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top: 20px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            background: rgba(255, 255, 255, 0.49);
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            padding: 20px;
+        }
+
+        .edit-container h1 {
+            font-size: 34px;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .edit-form {
+            background-color: #f9f9f9;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 20px;
+            width: 100%;
+            max-width: 600px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .edit-form input,
+        .edit-form textarea {
+            width: calc(100% - 20px);
+            padding: 10px;
+            margin-bottom: 15px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+
+        .edit-form textarea {
+            height: 200px;
+            resize: vertical;
+        }
+
+        .edit-form button {
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .edit-form button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+<div class="edit-container">
+    <h1>Update Article</h1>
+    <form method="post" class="edit-form">
+        <input name="title" value="<!--TITLE-->" placeholder="Article Title"><br><br>
+        <input name="date" value="<!--DATE-->" placeholder="Publishing Date"><br><br>
+        <textarea name="content" placeholder="Article Content"><!--CONTENT--></textarea><br><br>
+        <button>Update</button>
+    </form>
+</div>
+</body>
+</html>

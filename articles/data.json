@@ -1,0 +1,20 @@
+[
+  {
+    "id": "1",
+    "title": "Primer artículo",
+    "date": "2025-07-10",
+    "content": "Este es un artículo de prueba. EDIT: HOLA2"
+  },
+  {
+    "id": "2",
+    "title": "Hola",
+    "date": "2025-07-12",
+    "content": "Este es otro articulo de prueba."
+  },
+  {
+    "id": "3",
+    "title": "Terminado",
+    "date": "2025-07-13",
+    "content": "He terminado la funcionalidad basica de este blog."
+  }
+]
